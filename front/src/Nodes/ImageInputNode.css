@@ -1,0 +1,64 @@
+.image-input-node {
+  width: 220px;
+  background-color: #e6f2fe;
+  border: 2px solid #0b0b0b;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+.node-icon {
+  font-size: 18px;
+}
+
+.image-clickable {
+  cursor: pointer;
+  height:auto;
+}
+
+.image-preview {
+  width: 160px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+  margin-bottom: 12px;
+}
+
+.image-placeholder {
+  width: 160px;
+  height: 120px;
+  background-color: #fbfcfd;
+  border: 1px dashed #8c8c8c;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3b3a3a;
+  font-size: 16px;
+  margin-bottom: 12px;
+  text-align: center;
+  padding: 10px;
+}
+
+.custom-handle {
+  width: 10px;
+  height: 10px;
+  background-color: #4a90e2;
+  border-radius: 50%;
+  right: -5px;
+}

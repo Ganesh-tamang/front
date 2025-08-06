@@ -1,0 +1,89 @@
+/* topbar.css */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--topbar-bg, #1E293B);
+  color: var(--topbar-text, #ffffff);
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.top-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.codegeneration-button{
+  padding: 20px;
+}
+.save-button{
+  margin-top: 20px;
+}
+.restore-button{
+  margin-top: 20px;
+}
+.top-bar-button {
+  background: var(--button-bg, #2196F3 );
+  color: var(--button-text, #ffffff);
+  border: none;
+  padding: 8px 15px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.top-bar-button:hover {
+  background: var(--button-hover-bg, #1976D2 );
+}
+
+.top-bar-button:disabled {
+  background: #2b4f7a;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.menu-toggle {
+  background: transparent;
+  border: none;
+  color: var(--topbar-text, #ffffff);
+  padding: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.menu-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* Dark Mode */
+.dark-mode .top-bar {
+  --topbar-bg: #121212;
+  --topbar-text: #ffffff;
+  --button-bg: #333;
+  --button-text: #ffffff;
+  --button-hover-bg: #444;
+}
+
+/* Light Mode */
+.light-mode .top-bar {
+  --topbar-bg: #ffffff;
+  --topbar-text: #333;
+  --button-bg: #f0f0f0;
+  --button-text: #333;
+  --button-hover-bg: #e0e0e0;
+}
